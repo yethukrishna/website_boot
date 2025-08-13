@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ODYSSEY</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="./style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+    <div id="container">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container-fluid">
+                <a class="navbar-brand text-white ms-4" href="#">ODYSSEY</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto me-5 mb-2 mb-lg-0 gap-5">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Gallery</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Contact</a>
+                        </li>
+                    </ul>
+                    <div class="d-grid gap-2 d-md-flex justify-content-md-end" role="button">
+                        <button class="btn neon-btn" type="submit">SIGN UP</button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <section id="home-content">
+            <div class="boxed-text text-light-emphasis">
+                <div class="fline animate__animated animate__fadeIn text-light">
+                    <h1 id="ftext">WELCOME</h1>
+                    <p>to the</p>
+                    <h1 id="ltext">ODYSSEY,</h1>
+                </div>
+                <p class="description animate__animated animate__fadeIn" class="d-block ">boundless journey where
+                    curiosity fuels our every step and the mysteries of the cosmos call us forward. Here, we set sail
+                    across the vast seas of space and time, venturing into galaxies far beyond our own, uncovering the
+                    secrets hidden among the stars. From the birth of distant suns to the silent dance of planets, from
+                    the wonder of cosmic phenomena to the uncharted territories of human imagination, our quest is
+                    endless. Together, we explore, discover, and dream — for in the universe, every horizon is just the
+                    beginning of another adventure.</p>
+            </div>
+            <div class="bg-images">
+                <img class="bg1" src="./images/moon.png" alt="no image">
+            </div>
+            <div class="heading2">
+                <h1 data-aos="fade-right" class="head2 text-light">Let's Begin</h1>
+            </div>
+            <div class="ship float-drift">
+                <img src="./images/UFO.png" class="ufo float" style="--dur: 4s; --amp: 10px;">
+            </div>
+        </section>
+        <section id="aboutus">
+            <div class="about">
+                <h2 data-aos="zoom-in" class="text-light align-items-center text-center">About Us</h2>
+                <p class="description2 text-light">At Odyssey, we are dreamers, explorers, and storytellers of the universe. Our mission is to inspire curiosity and ignite the spirit of discovery by venturing beyond the boundaries of the known. From unraveling cosmic mysteries to celebrating the beauty of the stars, we create a journey that connects science, imagination, and adventure. Together, we aim to transform wonder into knowledge, and knowledge into endless possibilities.</p>
+            </div>
+        </section>
+        <section id="gallery0" class="py-5">
+            <div class="container">
+                <h2 data-aos="zoom-in" class="text-light text-center mb-4">Gallery</h2>
+        
+                <div class="row g-3">
+                    <div class="col-6 col-md-4">
+                        <img data-aos="fade-right" src="./images/bg1.jpg" class="img-fluid rounded shadow" alt="Gallery 1">
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <img data-aos="fade-up" src="./images/galaxy.jpg" class="img-fluid rounded shadow" alt="Gallery 2">
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <img src="./images/planet1.png" class="planet img-fluid" alt="Gallery 3">
+                    </div>
+                    <div class="col-6 col-md-6">
+                        <img data-aos="fade-right" src="./images/galaxy2.jpg" class="img-fluid rounded shadow" alt="Gallery 4">
+                    </div>
+                    <div class="col-6 col-md-6">
+                        <img src="./images/galaxy3.jpg" class="img-fluid rounded shadow" alt="Gallery 5">
+                    </div>
+                    <div class="video1 col-6 col-md-6">
+                        <video src="./images/wormhole.mp4" autoplay muted loop playsinline></video>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="">
+            <div class="">
+                <h2 class="text-light text-center mb-4">Contacts</h2>
+            </div>
+            <div class="iconCollection">
+                <!-- linkedin -->
+                <div class="icon">
+                    <a href=""><i class="fa-brands fa-square-linkedin brands"></i></a>
+                </div>
+                <!-- twitter -->
+                <div class="icon">
+                    <a href=""><i class="fa-brands fa-twitter brands"></i></i></a>
+                </div>
+                <!-- whatsapp -->
+                <div class="icon">
+                    <a href=""><i class="fa-brands fa-whatsapp brands"></i></i></a>
+                </div>
+                <!-- github -->
+                <div class="icon">
+                    <a href=""><i class="fa-brands fa-github brands"></i></i></a>
+                </div>
+                <!-- instagram -->
+                <div class="icon">
+                    <a href=""><i class="fa-brands fa-instagram brands"></i></i></a>
+                </div>
+                <!-- facebook -->
+                <div class="icon">
+                    <a href=""><i class="fa-brands fa-facebook brands"></i></i></a>
+                </div>
+            </div>
+        </section>
+        <footer class="footer text-center text-light py-4">
+            <div class="container">
+                <!-- Social Links -->
+                <div class="mb-3">
+                    <a href="#" class="footer-icon"><i class="fab fa-square-linkedin"></i></a>
+                    <a href="#" class="footer-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="footer-icon"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" class="footer-icon"><i class="fab fa-github"></i></a>
+                    <a href="#" class="footer-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="footer-icon"><i class="fab fa-facebook"></i></a>
+                </div>
+                <!-- Copyright -->
+                <p class="mb-0 small">
+                    &copy; Yethukrishna K J Portfolio - June 2025, All Rights Reserved
+                </p>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+
+</html>
